@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "193162105011",
+    "project_id": "mitrakarya-fd5d6",
+    "storage_bucket": "mitrakarya-fd5d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193162105011:android:f842fe484503bdadcb20c6",
+        "android_client_info": {
+          "package_name": "com.example.mitra_karya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6f2aSWfPfvV3HU4WxzA1H2NFKz6HDDqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
